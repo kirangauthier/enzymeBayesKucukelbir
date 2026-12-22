@@ -90,3 +90,9 @@ ENV/
 
 requirements.in
 mypythonfile.py
+
+# Individual enzyme tracks and single-track results stay out of this repository
+final-project/mengqi_buffer/
+final-project/mengqi_buffer_hist.txt
+final-project/enzymeBayes_results/
+final-project/results_ind_*/
